@@ -50,5 +50,6 @@ more important number.
 
 ## AI tool declaration
 
-Claude (Anthropic) was used as a coding assistant and to explain the code.
-All members have read the code and can explain it.
+We used Claude (an AI assistant by Anthropic) for guidance, code suggestions and
+explanations while building this project. We ran and tested all the code ourselves,
+and every member has read it and can explain it.
