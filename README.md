@@ -53,3 +53,18 @@ more important number.
 We used Claude (an AI assistant by Anthropic) for guidance, code suggestions and
 explanations while building this project. We ran and tested all the code ourselves,
 and every member has read it and can explain it.
+## Screenshots
+
+### Data tab
+![Data tab](reports/01_data.png)
+
+### Analysis tab
+![Analysis tab](reports/02_analysis.png)
+![Analysis tab (continued)](reports/02_analysis2.png)
+
+### Charts tab
+![Charts tab](reports/03_charts.png)
+![Charts tab (continued)](reports/03_charts2.png)
+
+### Model results tab
+![Model results tab](reports/04_model.png)
